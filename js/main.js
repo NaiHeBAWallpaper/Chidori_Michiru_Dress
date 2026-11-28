@@ -44,7 +44,8 @@ const subtitleLocales = {
 	Chinese: 'zh-Hans',
 	TraditionalChinese: 'zh-Hant',
 	Japanese: 'ja',
-	Korean: 'ko'
+	Korean: 'ko',
+	Thai: 'th'
 };
 
 const CHARACTER = 'CH0296';
@@ -61,21 +62,22 @@ const AUDIO_DETAIL = [
                 "手裏剣の飾りがついてて、良い感じ……じゃん！？"
             ],
             English: [
-                "What's inside is... a ring!?",
-                "It's got a shuriken decoration on it... looks pretty cool, doesn't it!?"
+                "Inside, there's...a ring! What?!",
+                "I-Isn't it amazing with the shuriken decoration?! Whoa!"
             ],
             Chinese: [
                 "里面是……戒指！？",
                 "上面还有手里剑的装饰，感觉不错嘛……！？"
             ],
             TraditionalChinese: [
-                "裡面是……戒指！？",
-                "上面還有手裡劍的裝飾，感覺不錯嘛……！？"
+                "裡面是……戒指對吧！？",
+                "上面還有手裏劍的裝飾，感覺……不錯嘛！？"
             ],
             Korean: [
-                "그 안에 있는 것은... 반지야!",
-                "수리검 장식도 달려 있고, 꽤 괜찮은데……!?"
-            ]
+                "안에 든 건…… 반지, 네?!",
+                "수리검 장식이 달려 있어서 멋지잖아?! 우아아아!"
+            ],
+            Thai: ["ข้างในคือ... แหวนนี่นา?!","มะ... มีชูริเคนห้อยอยู่ด้วย เท่สุดๆ ไปเลย! ว้าววว!"]
         }
     },
     {
@@ -85,21 +87,22 @@ const AUDIO_DETAIL = [
                 "あ、いや、いいんだけど……。"
             ],
             English: [
-                "...Eh? You're going to put it on me... Sensei-dono?",
-                "Ah, no, I mean, I don't mind, but..."
+                "...Hm? Eh? Honorable Sensei? Are you putting it on...?",
+                "N-No, it's not like it matters...! "
             ],
             Chinese: [
                 "诶？老师殿下，要为我戴上吗……？",
                 "啊，不是，也行啦……"
             ],
             TraditionalChinese: [
-                "誒？老師殿下，要為我戴上嗎……？",
-                "啊，不是，也行啦……"
+                "……咦？老師大人，要戴嗎……？",
+                "啊，不，我是無所謂啦……"
             ],
             Korean: [
-                "내 몸에 맡기려니?",
-                "아, 아니, 난 상관없어, 하지만..."
-            ]
+                "……응? 에? 선생 공? 끼는 거야……?",
+                "아, 아니, 상관은 없지만……! "
+            ],
+            Thai: ["หืม...? ท่านอาจารย์? จะใส่งั้นเหรอ...?","มะ... ไม่หรอก ข้าน้อยไม่ติดอะไร...! "]
         }
     },
     {
@@ -109,21 +112,22 @@ const AUDIO_DETAIL = [
                 "（これって……告白、みたいな――！？）"
             ],
             English: [
-                "(Wait... giving a ring to someone...?)",
-                "(Is this... like... a confession—!?)"
+                "(Huh? Giving a ring to someone...?) ",
+                "(Isn't this...like a confession?!) "
             ],
             Chinese: [
                 "（诶……？把戒指给对方……？）",
                 "（就像……告白一样——！？）"
             ],
             TraditionalChinese: [
-                "（誒……？把戒指給對方……？）",
-                "（就像……告白一樣——！？）"
+                "（咦……？把戒指，　交給對方……？） ",
+                "（這樣……不就像是　在告白嗎──！？）"
             ],
             Korean: [
-                "(잠깐만... 누군가에게 반지를...?)",
-                "(이건... 마치... 고백이야!?)"
-            ]
+                "(어라? 반지를, 상대에게 건넨다……?) ",
+                "(이건…… 고백 같잖아?!) "
+            ],
+            Thai: ["(เอ๋? ถ้ายื่นแหวน ให้คนอื่น...?) ","(นี่มัน... เหมือนสารภาพรักเลย?!) "]
         }
     },
     {
@@ -133,21 +137,22 @@ const AUDIO_DETAIL = [
                 "別に狙ってたわけじゃなくて……！でも、えっと……！"
             ],
             English: [
-                "W-Wait a minute, Sensei-dono!",
-                "It's not like I was aiming for this or anything...! But, um...!"
+                "H-Hold on, Honorable Sensei!",
+                "This was definitely not intentional... I mean, well...! "
             ],
             Chinese: [
                 "等等，等等！老师殿下！",
                 "我也不是有什么企图啦……！不过，嗯……！"
             ],
             TraditionalChinese: [
-                "等等，等等！老師殿下！",
-                "我也不是有什麼企圖啦……！不過，嗯……！"
+                "先，先等一下，老師大人！",
+                "這真的不是我算好的……不過，那個……！ "
             ],
             Korean: [
-                "잠깐만, 선생님 도노!",
-                "이건 제가 이런 것을 목표로 하고 있는 건 아니죠."
-            ]
+                "자, 잠깐만 기다려봐, 선생 공!",
+                "이건 절대로 노린 게 아니라…… 아니, 그게……! "
+            ],
+            Thai: ["ระ... รอเดี๋ยวนะ ท่านอาจารย์!","ข้าน้อยไม่ได้ตั้งใจให้เป็นแบบนี้... ไม่สิ คือว่า...! "]
         }
     },
     {
@@ -156,17 +161,18 @@ const AUDIO_DETAIL = [
                 "うぅ……うああぁ～～っ！！"
             ],
             English: [
-                "Uuu... Waaaaah~~!!"
+                "Ugh, aaaah...!"
             ],
             Chinese: [
                 "呜呜……呜哇~！？"
             ],
             TraditionalChinese: [
-                "嗚嗚……嗚哇~！？"
+                "嗚……嗚啊啊～～！"
             ],
             Korean: [
-                "우우... 와아아~~!!"
-            ]
+                "우으, 우냐아아악……!"
+            ],
+            Thai: ["วะ... ว้ากกก...!"]
         }
     }
 ];
@@ -278,7 +284,7 @@ function playVoiceline() {
 			track.play().catch(finish);
 
 			if (dialogBox) {
-				textbox.textContent = dialog[window.selectedLanguage][index];
+				textbox.textContent = getSubtitleText(dialog, window.selectedLanguage, index);
 				textbox.style.opacity = 1;
 			}
 		},
@@ -448,6 +454,16 @@ function setMouse(event) {
 	return { x: ax - canvas.width * positionX, y: ay - canvas.height * positionY };
 }
 
+function getSubtitleText(dialog, language, index) {
+	let text = dialog?.[language]?.[index];
+	if (text == null && language === 'Thai') {
+		language = 'English';
+		text = dialog?.[language]?.[index];
+	}
+	textbox.lang = subtitleLocales[language];
+	return text ?? "";
+}
+
 function updateSubtitleLanguage() {
 	let language = subtitleLanguagePreference;
 	if (language === 'auto') {
@@ -461,6 +477,8 @@ function updateSubtitleLanguage() {
 			language = 'Japanese';
 		} else if (primary === 'ko' || primary === 'korean' || primary === 'koreana') {
 			language = 'Korean';
+		} else if (primary === 'th' || primary === 'thai') {
+			language = 'Thai';
 		} else {
 			language = 'English';
 		}
@@ -470,7 +488,7 @@ function updateSubtitleLanguage() {
 	window.selectedLanguage = language;
 	textbox.lang = subtitleLocales[language];
 	const clip = currentTracks.at(-1);
-	if (dialogBox && clip) textbox.textContent = clip.dialog[language][clip.index];
+	if (dialogBox && clip) textbox.textContent = getSubtitleText(clip.dialog, language, clip.index);
 }
 
 function init() {

@@ -490,12 +490,8 @@ function releasedMouse() {
 			if (untrackerID == -1) {
 				untrackerID = setInterval(untrackMouse, 20);
 			}
-			let eyetracking = spineData.state.setAnimation(1, 'LookEnd_01_M', false);
-			let eyetracking2 = spineData.state.setAnimation(2, 'LookEnd_01_A', false);
-			eyetracking.mixDuration = 0;
-			eyetracking2.mixDuration = 0;
-			spineData.state.addEmptyAnimation(1, 0.5, 0);
-			spineData.state.addEmptyAnimation(2, 0.5, 0);
+			spineData.state.setEmptyAnimation(1, 0.5);
+			spineData.state.setEmptyAnimation(2, 0.5);
 			break;
 		default:
 	}
@@ -812,6 +808,12 @@ function load(dynamicBinaryPath, dynamicAtlasPath) {
 	}
 
 	spineData.state.addAnimation(0, 'Idle_01', true, 0);
+	if (spineData.skeleton.data.findAnimation('Sakura_01_R')) {
+		spineData.state.setAnimation(3, 'Sakura_01_R', true);
+	}
+	if (spineData.skeleton.data.findAnimation('Sakura_02_R')) {
+		spineData.state.setAnimation(4, 'Sakura_02_R', true);
+	}
 
 	interactionLoad();
 	resize();

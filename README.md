@@ -1,3 +1,5 @@
+![Chidori Michiru (Dress) wallpaper preview](assets/loading.jpg)
+
 # Chidori Michiru (Dress)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
